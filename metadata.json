@@ -1,0 +1,6 @@
+{
+  "name": "AI Programming Quiz Generator",
+  "description": "Generate custom programming questions across various topics and languages using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
